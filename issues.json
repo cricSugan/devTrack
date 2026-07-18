@@ -1,0 +1,34 @@
+[
+    {
+        "id": 1,
+        "title": "Not able to login",
+        "description": "User facinting the issue to not to login",
+        "status": "open",
+        "priority": "critical",
+        "reporter_id": 1
+    },
+    {
+        "id": 2,
+        "title": "Jira isssue",
+        "description": "User not able to login got jira",
+        "status": "open",
+        "priority": "critical",
+        "reporter_id": 2
+    },
+    {
+        "id": 3,
+        "title": "Headphone Issue",
+        "description": "User secondary headphone is not working",
+        "status": "open",
+        "priority": "low",
+        "reporter_id": 3
+    },
+    {
+        "id": 5,
+        "title": "Issue no5.",
+        "description": "Issue no.5",
+        "status": "open",
+        "priority": "medium",
+        "reporter_id": 2
+    }
+]
